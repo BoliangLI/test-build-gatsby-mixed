@@ -1,0 +1,1 @@
+{"name":"test-gatsby-mixed","private":true,"scripts":{"build":"gatsby build"},"dependencies":{"gatsby":"^5","react":"^18","react-dom":"^18"}}

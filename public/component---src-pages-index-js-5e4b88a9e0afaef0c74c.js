@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunktest_gatsby_mixed=self.webpackChunktest_gatsby_mixed||[]).push([[293],{9639:function(e,t,n){n.r(t),n.d(t,{default:function(){return s}});var u=n(6540);function s(){return u.createElement("h1",null,"Hello Gatsby")}}}]);
+//# sourceMappingURL=component---src-pages-index-js-5e4b88a9e0afaef0c74c.js.map
